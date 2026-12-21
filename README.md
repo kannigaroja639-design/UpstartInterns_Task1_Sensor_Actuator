@@ -2,7 +2,7 @@ UpstartInterns – Task 01: Sensor and Actuator
 
 Project Title
 
-IR Sensor Based LED Control Using Arduino Uno
+Automatic Light Control Using LDR Sensor and Arduino Uno
 
 1. Introduction
 
